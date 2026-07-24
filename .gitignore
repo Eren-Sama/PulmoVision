@@ -1,0 +1,11 @@
+dataset/
+Dataset/
+__pycache__/
+*.pyc
+.venv/
+.hf_cache/
+.vscode/
+prediction.log
+training.log
+output.csv
+output*.csv

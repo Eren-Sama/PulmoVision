@@ -1,0 +1,16 @@
+torch
+torchvision
+scikit-learn==1.4.2
+scipy==1.13.1
+pandas
+numpy==1.26.4
+streamlit
+funcyou==1.0.8
+peft==0.7.1
+transformers==4.36.2
+accelerate==0.25.0
+pillow
+matplotlib
+seaborn
+tqdm
+pytest
